@@ -15,11 +15,11 @@ const Favorites: React.FC = () => {
         <IonToolbar>
           <IonButtons slot="start">
             <IonMenuButton></IonMenuButton>
-            <IonTitle>Favorites</IonTitle>
+            <IonTitle></IonTitle>
           </IonButtons>
         </IonToolbar>
         <IonContent>
-          <h1>Template</h1>
+          <h1>Favorites</h1>
         </IonContent>
       </IonHeader>
     </IonPage>
